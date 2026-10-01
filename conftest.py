@@ -8,7 +8,10 @@ def driver():
     
     driver = webdriver.Chrome()
     driver.maximize_window()
-    yield driver         
+   # Espera implicita
+    driver.implicitly_wait(10)
+    yield driver 
+    # Cerrar el navegador al terminar el test  
     driver.quit()        
 
 
