@@ -35,3 +35,10 @@ para validar el login, el catálogo de productos y el carrito de compras.
 pytest
 ```
 El reporte se genera en `reports/reporte.html`.
+
+
+## Evidencias
+- `reports/reporte.html`: reporte HTML de la última ejecución.
+- `reports/ejecucion.log`: log con cada paso de las pruebas.
+- `reports/screenshots/`: capturas automáticas cuando un test falla.
+  La captura incluida se generó forzando un fallo en el test de login para comprobar que la captura automática funciona.

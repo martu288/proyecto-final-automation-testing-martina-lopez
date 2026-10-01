@@ -12,6 +12,7 @@ def test_login_exitoso(driver):
     # Validar que el título de la sección diga "Products"
     titulo = driver.find_element(By.CLASS_NAME, "title")
     assert titulo.text == "Products"
+    
 
     # Validar que el logo diga "Swag Labs"
     logo = driver.find_element(By.CLASS_NAME, "app_logo")
