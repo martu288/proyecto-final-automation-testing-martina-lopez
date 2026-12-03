@@ -1,4 +1,5 @@
-from selenium.webdriver.common.by import By
+
+from pages.inventory_page import InventoryPage
 from pages.login_page import LoginPage
 
 
@@ -13,8 +14,9 @@ def test_login_exitoso(driver):
     assert "/inventory.html" in driver.current_url
 
     # Validar título "Products" y logo "Swag Labs"
-    assert driver.find_element(By.CLASS_NAME, "title").text == "Products"
-    assert driver.find_element(By.CLASS_NAME, "app_logo").text == "Swag Labs"
+    inventario = InventoryPage(driver)
+    assert inventario.obtener_titulo() == "Products"
+    assert inventario.obtener_logo() == "Swag Labs"
 
 
 def test_login_invalido(driver):

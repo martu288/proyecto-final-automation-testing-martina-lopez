@@ -1,30 +1,29 @@
-from selenium.webdriver.common.by import By
-from utils.login import login
+import logging
+from pages.login_page import LoginPage
+from pages.inventory_page import InventoryPage
 
 
 def test_inventario(driver):
-    # Hacer login para entrar al inventario.
-    login(driver)
+    # Hacer login con el usuario estándar
+    login_page = LoginPage(driver)
+    login_page.abrir()
+    login_page.login("standard_user", "secret_sauce")
+    login_page.esperar_inventario()
+
+    inventario = InventoryPage(driver)
 
     # Validar el título de la página
     assert driver.title == "Swag Labs"
 
-    # Validar que haya al menos un producto visible.
-    productos = driver.find_elements(By.CLASS_NAME, "inventory_item")
-    assert len(productos) > 0
+    # Validar que haya al menos un producto
+    assert len(inventario.obtener_productos()) > 0
 
-    # Validar que estén presentes el menú y el filtro de ordenamiento
-    menu = driver.find_element(By.ID, "react-burger-menu-btn")
-    assert menu.is_displayed()
+    # Validar que el menú y el filtro estén visibles
+    assert inventario.menu_visible()
+    assert inventario.filtro_visible()
 
-    filtro = driver.find_element(By.CLASS_NAME, "product_sort_container")
-    assert filtro.is_displayed()
-
-    # Obtener nombre y precio del primer producto
-    nombre = productos[0].find_element(By.CLASS_NAME, "inventory_item_name").text
-    precio = productos[0].find_element(By.CLASS_NAME, "inventory_item_price").text
-    print(f"Primer producto: {nombre} - {precio}")
-
-    # Validar que el nombre no esté vacío y que el precio tenga el signo $
+    # Obtener y validar nombre y precio del primer producto
+    nombre, precio = inventario.obtener_nombre_y_precio_primero()
+    logging.info(f"Primer producto: {nombre} - {precio}")
     assert nombre != ""
     assert precio.startswith("$")
