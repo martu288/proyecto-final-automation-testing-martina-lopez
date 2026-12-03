@@ -1,9 +1,49 @@
-00:02:58 - INFO - Abriendo la página de login
-00:02:58 - INFO - Ingresando con el usuario standard_user
-00:02:59 - INFO - Login exitoso, se cargó el inventario
-00:03:03 - INFO - Abriendo la página de login
-00:03:04 - INFO - Ingresando con el usuario standard_user
-00:03:05 - INFO - Login exitoso, se cargó el inventario
-00:03:09 - INFO - Abriendo la página de login
-00:03:09 - INFO - Ingresando con el usuario standard_user
-00:03:10 - INFO - Login exitoso, se cargó el inventario
+20:27:56 - INFO - Abriendo navegador Chrome
+20:27:58 - INFO - Abriendo la página de login
+20:27:59 - INFO - Ingresando con el usuario standard_user
+20:28:00 - INFO - Login exitoso, se cargó el inventario
+20:28:00 - INFO - Producto agregado al carrito: Sauce Labs Backpack
+20:28:00 - INFO - Yendo al carrito
+20:28:00 - INFO - Cerrando navegador
+20:28:03 - INFO - Abriendo navegador Chrome
+20:28:04 - INFO - Abriendo la página de login
+20:28:05 - INFO - Ingresando con el usuario standard_user
+20:28:06 - INFO - Login exitoso, se cargó el inventario
+20:28:06 - INFO - Producto agregado al carrito: Sauce Labs Backpack
+20:28:06 - INFO - Yendo al carrito
+20:28:06 - INFO - Completando checkout para Martina Lopez
+20:28:07 - INFO - Finalizando la compra
+20:28:07 - INFO - Cerrando navegador
+20:28:09 - INFO - Abriendo navegador Chrome
+20:28:11 - INFO - Abriendo la página de login
+20:28:20 - INFO - Ingresando con el usuario standard_user
+20:28:20 - INFO - Login exitoso, se cargó el inventario
+20:28:20 - INFO - Producto agregado al carrito: Sauce Labs Backpack
+20:28:20 - INFO - Yendo al carrito
+20:28:20 - INFO - Completando checkout para Juan Perez
+20:28:21 - INFO - Finalizando la compra
+20:28:21 - INFO - Cerrando navegador
+20:28:23 - INFO - Abriendo navegador Chrome
+20:28:25 - INFO - Abriendo la página de login
+20:28:26 - INFO - Ingresando con el usuario standard_user
+20:28:27 - INFO - Login exitoso, se cargó el inventario
+20:28:27 - INFO - Primer producto: Sauce Labs Backpack - $29.99
+20:28:27 - INFO - Cerrando navegador
+20:28:29 - INFO - Abriendo navegador Chrome
+20:28:31 - INFO - Abriendo la página de login
+20:28:33 - INFO - Ingresando con el usuario standard_user
+20:28:33 - INFO - Login exitoso, se cargó el inventario
+20:28:34 - ERROR - Test fallido: test_login_exitoso. Captura guardada en reports\screenshots\test_login_exitoso_2026-12-03_20-28-34.png
+20:28:34 - INFO - Cerrando navegador
+20:28:37 - INFO - Abriendo navegador Chrome
+20:28:38 - INFO - Abriendo la página de login
+20:28:39 - INFO - Ingresando con el usuario standard_user
+20:28:39 - INFO - Cerrando navegador
+20:28:42 - INFO - Abriendo navegador Chrome
+20:28:43 - INFO - Abriendo la página de login
+20:28:45 - INFO - Ingresando con el usuario locked_out_user
+20:28:45 - INFO - Cerrando navegador
+20:28:47 - INFO - Abriendo navegador Chrome
+20:28:49 - INFO - Abriendo la página de login
+20:28:51 - INFO - Ingresando con el usuario 
+20:28:52 - INFO - Cerrando navegador
