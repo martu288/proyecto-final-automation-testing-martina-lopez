@@ -1,6 +1,7 @@
 import logging
 from selenium.webdriver.common.by import By
-
+from selenium.webdriver.support.ui import WebDriverWait
+from selenium.webdriver.support import expected_conditions as EC
 
 class CheckoutPage:
     """Páginas del proceso de checkout (datos, resumen y confirmación)."""
@@ -24,13 +25,15 @@ class CheckoutPage:
         self.driver.find_element(*self.CAMPO_CODIGO_POSTAL).send_keys(codigo_postal)
 
     def continuar(self):
-        # Pasar al resumen de la compra
+        # Pasar al resumen y esperar a que cargue la página
         self.driver.find_element(*self.BOTON_CONTINUAR).click()
+        WebDriverWait(self.driver, 10).until(EC.url_contains("checkout-step-two.html"))
 
     def finalizar(self):
-        # Confirmar la compra
+        # Confirmar la compra y esperar a que cargue la confirmación
         logging.info("Finalizando la compra")
         self.driver.find_element(*self.BOTON_FINALIZAR).click()
+        WebDriverWait(self.driver, 10).until(EC.url_contains("checkout-complete.html"))
 
     def obtener_mensaje_confirmacion(self):
         # Devolver el mensaje final de la compra
