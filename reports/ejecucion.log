@@ -1,48 +1,62 @@
-20:38:56 - INFO - Abriendo navegador Chrome
-20:38:57 - INFO - Abriendo la página de login
-20:39:00 - INFO - Ingresando con el usuario standard_user
-20:39:01 - INFO - Login exitoso, se cargó el inventario
-20:39:01 - INFO - Producto agregado al carrito: Sauce Labs Backpack
-20:39:01 - INFO - Yendo al carrito
-20:39:01 - INFO - Cerrando navegador
-20:39:03 - INFO - Abriendo navegador Chrome
-20:39:05 - INFO - Abriendo la página de login
-20:39:08 - INFO - Ingresando con el usuario standard_user
-20:39:09 - INFO - Login exitoso, se cargó el inventario
-20:39:09 - INFO - Producto agregado al carrito: Sauce Labs Backpack
-20:39:09 - INFO - Yendo al carrito
-20:39:09 - INFO - Completando checkout para Martina Lopez
-20:39:10 - INFO - Finalizando la compra
-20:39:10 - INFO - Cerrando navegador
-20:39:12 - INFO - Abriendo navegador Chrome
-20:39:14 - INFO - Abriendo la página de login
-20:39:16 - INFO - Ingresando con el usuario standard_user
-20:39:16 - INFO - Login exitoso, se cargó el inventario
-20:39:16 - INFO - Producto agregado al carrito: Sauce Labs Backpack
-20:39:16 - INFO - Yendo al carrito
-20:39:17 - INFO - Completando checkout para Juan Perez
-20:39:17 - INFO - Finalizando la compra
-20:39:17 - INFO - Cerrando navegador
-20:39:20 - INFO - Abriendo navegador Chrome
-20:39:21 - INFO - Abriendo la página de login
-20:39:23 - INFO - Ingresando con el usuario standard_user
-20:39:24 - INFO - Login exitoso, se cargó el inventario
-20:39:24 - INFO - Primer producto: Sauce Labs Backpack - $29.99
-20:39:24 - INFO - Cerrando navegador
-20:39:26 - INFO - Abriendo navegador Chrome
-20:39:28 - INFO - Abriendo la página de login
-20:39:30 - INFO - Ingresando con el usuario standard_user
-20:39:30 - INFO - Login exitoso, se cargó el inventario
-20:39:30 - INFO - Cerrando navegador
-20:39:33 - INFO - Abriendo navegador Chrome
-20:39:34 - INFO - Abriendo la página de login
-20:39:36 - INFO - Ingresando con el usuario standard_user
-20:39:37 - INFO - Cerrando navegador
-20:39:39 - INFO - Abriendo navegador Chrome
-20:39:41 - INFO - Abriendo la página de login
-20:39:42 - INFO - Ingresando con el usuario locked_out_user
-20:39:43 - INFO - Cerrando navegador
-20:39:45 - INFO - Abriendo navegador Chrome
-20:39:47 - INFO - Abriendo la página de login
-20:39:48 - INFO - Ingresando con el usuario 
-20:39:48 - INFO - Cerrando navegador
+20:54:18 - INFO - GET https://jsonplaceholder.typicode.com/posts/1
+20:54:19 - INFO - Respuesta: 200
+20:54:19 - INFO - GET https://jsonplaceholder.typicode.com/posts
+20:54:20 - INFO - Respuesta: 200
+20:54:20 - INFO - GET https://jsonplaceholder.typicode.com/posts/9999
+20:54:21 - INFO - Respuesta: 404
+20:54:21 - INFO - POST https://jsonplaceholder.typicode.com/posts con datos {'title': 'Prueba QA', 'body': 'Post creado desde pytest', 'userId': 1}
+20:54:22 - INFO - Respuesta: 201
+20:54:22 - INFO - DELETE https://jsonplaceholder.typicode.com/posts/1
+20:54:23 - INFO - Respuesta: 200
+20:54:23 - INFO - GET https://jsonplaceholder.typicode.com/posts/1
+20:54:23 - INFO - Respuesta: 200
+20:54:23 - INFO - GET https://jsonplaceholder.typicode.com/users/1
+20:54:25 - INFO - Respuesta: 200
+20:54:25 - INFO - Abriendo navegador Chrome
+20:54:27 - INFO - Abriendo la página de login
+20:54:30 - INFO - Ingresando con el usuario standard_user
+20:54:30 - INFO - Login exitoso, se cargó el inventario
+20:54:30 - INFO - Producto agregado al carrito: Sauce Labs Backpack
+20:54:31 - INFO - Yendo al carrito
+20:54:31 - INFO - Cerrando navegador
+20:54:33 - INFO - Abriendo navegador Chrome
+20:54:35 - INFO - Abriendo la página de login
+20:54:36 - INFO - Ingresando con el usuario standard_user
+20:54:37 - INFO - Login exitoso, se cargó el inventario
+20:54:37 - INFO - Producto agregado al carrito: Sauce Labs Backpack
+20:54:37 - INFO - Yendo al carrito
+20:54:37 - INFO - Completando checkout para Martina Lopez
+20:54:38 - INFO - Finalizando la compra
+20:54:38 - INFO - Cerrando navegador
+20:54:40 - INFO - Abriendo navegador Chrome
+20:54:41 - INFO - Abriendo la página de login
+20:54:44 - INFO - Ingresando con el usuario standard_user
+20:54:44 - INFO - Login exitoso, se cargó el inventario
+20:54:44 - INFO - Producto agregado al carrito: Sauce Labs Backpack
+20:54:44 - INFO - Yendo al carrito
+20:54:45 - INFO - Completando checkout para Juan Perez
+20:54:45 - INFO - Finalizando la compra
+20:54:45 - INFO - Cerrando navegador
+20:54:47 - INFO - Abriendo navegador Chrome
+20:54:49 - INFO - Abriendo la página de login
+20:54:51 - INFO - Ingresando con el usuario standard_user
+20:54:51 - INFO - Login exitoso, se cargó el inventario
+20:54:51 - INFO - Primer producto: Sauce Labs Backpack - $29.99
+20:54:51 - INFO - Cerrando navegador
+20:54:54 - INFO - Abriendo navegador Chrome
+20:54:55 - INFO - Abriendo la página de login
+20:54:57 - INFO - Ingresando con el usuario standard_user
+20:54:58 - INFO - Login exitoso, se cargó el inventario
+20:54:58 - INFO - Cerrando navegador
+20:55:00 - INFO - Abriendo navegador Chrome
+20:55:02 - INFO - Abriendo la página de login
+20:55:03 - INFO - Ingresando con el usuario standard_user
+20:55:04 - INFO - Cerrando navegador
+20:55:06 - INFO - Abriendo navegador Chrome
+20:55:08 - INFO - Abriendo la página de login
+20:55:09 - INFO - Ingresando con el usuario locked_out_user
+20:55:10 - INFO - Cerrando navegador
+20:55:12 - INFO - Abriendo navegador Chrome
+20:55:14 - INFO - Abriendo la página de login
+20:55:16 - INFO - Ingresando con el usuario 
+20:55:16 - INFO - Cerrando navegador
